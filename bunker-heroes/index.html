@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bunker Heroes: Tower Defense, an offline strategy game for Android</title>
+<meta name="description" content="Place weapons, lead heroes and stop the Dreadrot horde. 100 chapters, 10 arenas and an endless run. Free to play, works offline, on Android.">
+<link rel="canonical" href="https://soloanch.github.io/bunker-heroes/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bunker Heroes: Tower Defense">
+<meta property="og:description" content="Hold the road. Stop the horde. 100 chapters, free to play, works offline.">
+<meta property="og:url" content="https://soloanch.github.io/bunker-heroes/">
+<meta property="og:image" content="https://soloanch.github.io/bunker-heroes/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#22302a">
+<link rel="icon" href="img/icon48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="img/icon180.png">
+<link rel="preload" href="font/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Bunker Heroes: Tower Defense","operatingSystem":"Android 7.0 or later","applicationCategory":"GameApplication","genre":"Tower defense","author":{"@type":"Person","name":"Solo Anch"},"image":"https://soloanch.github.io/bunker-heroes/img/share.jpg","url":"https://soloanch.github.io/bunker-heroes/","playMode":"SinglePlayer"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <a class="mark" href="#main" aria-label="Bunker Heroes, start of the page"><img src="img/logo.webp" width="1000" height="269" alt="Bunker Heroes: Tower Defense"></a>
+  <nav aria-label="Page">
+    <a href="#trailer">Trailer</a><a href="#arenas">Arenas</a><a href="#weapons">Weapons</a><a href="#heroes">Heroes</a><a href="#horde">The horde</a><a href="#questions">Questions</a>
+  </nav>
+  <a class="btn small" data-play>Coming to Google Play</a>
+</header>
+
+<main id="main">
+<section class="hero">
+  <video class="loop" autoplay muted loop playsinline poster="img/hero.webp" aria-hidden="true" tabindex="-1"><source src="video/loop.mp4" type="video/mp4"></video>
+  <div class="hero-text">
+    <h1>Hold the road.<br>Stop the horde.</h1>
+    <p>The Dreadrot has reached your border. Choose where every weapon stands, call your heroes, and keep the monsters out of the bunker.</p>
+    <p class="acts"><a class="btn" href="#trailer">Watch the trailer</a><a class="btn" data-play>Coming to Google Play</a></p>
+    <p class="facts">Free to play. Works offline. For Android 7 and later.</p>
+  </div>
+  <button class="still" type="button" aria-pressed="false">Pause video</button>
+</section>
+
+<section class="trailer" id="trailer">
+  <div class="wrap">
+    <h2>Thirty seconds at the front</h2>
+    <p class="lead">Everything you see is filmed in the game itself.</p>
+    <video controls preload="none" playsinline poster="img/trailer.webp" width="1920" height="1080"><source src="video/trailer.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="play">
+  <div class="wrap">
+    <h2>You never pull a trigger. You decide where they stand.</h2>
+    <ol>
+      <li><img loading="lazy" src="img/shot1.webp" width="1280" height="720" alt="Weapons and soldiers beside a forest road while monsters come round the bend"><h3>Study the road</h3><p>Every chapter has its own bends, walls and crossings. Drag and zoom to find the place where one weapon covers the most.</p></li>
+      <li><img loading="lazy" src="img/shot2.webp" width="1280" height="720" alt="A battle on an icy road between snow-covered walls"><h3>Place and upgrade</h3><p>See the reach of a weapon before you pay. Earn points for every monster you stop, and spend them while the battle runs.</p></li>
+      <li><img loading="lazy" src="img/shot3.webp" width="1280" height="720" alt="The victory page with three stars and the rewards"><h3>Win and grow</h3><p>Reach two objectives in every chapter, collect the rewards, and buy upgrades that last.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="arenas" id="arenas">
+  <div class="wrap">
+    <h2>One hundred chapters across ten arenas</h2>
+    <p class="lead">Follow the road from the green forest to the black diamond mine. Pick an arena to see its map.</p>
+  </div>
+  <figure class="map"><img id="map" src="img/map0.webp" width="1900" height="900" alt="Painted map of the Green Forest"><figcaption><strong id="mapn">Green Forest</strong><span id="mapt"></span></figcaption></figure>
+  <div class="wrap"><div class="pins" id="pins" role="group" aria-label="Arenas"></div></div>
+</section>
+
+<section class="weapons" id="weapons">
+  <div class="wrap">
+    <h2>Fifteen ways to stop them</h2>
+    <div class="arms">
+      <div class="shelf" id="shelf" role="group" aria-label="Weapons and soldiers"></div>
+      <div class="card" aria-live="polite"><img id="wi" width="308" height="238" alt=""><h3 id="wn"></h3><p id="wt"></p><dl><dt>Damage per second</dt><dd><i id="wd"></i></dd><dt>Reach</dt><dd><i id="wr"></i></dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="heroes" id="heroes">
+  <div class="wrap">
+    <h2>Five heroes who answer when you call</h2>
+    <p class="lead">Each one has a voice and a special power. Upgrade them, unlock two more powers each, and put them in their own jet.</p>
+    <ul>
+      <li><img loading="lazy" src="img/hero_hammer.webp" width="320" height="320" alt=""><h3>Big Hammer</h3><p>A giant builder with a steel hammer. Slow, but very tough.</p><p class="pow">Ground smash</p></li>
+      <li><img loading="lazy" src="img/hero_sky.webp" width="320" height="320" alt=""><h3>Sky Runner</h3><p>Flies with a jet pack and fires two pistols.</p><p class="pow">Rocket rain</p></li>
+      <li><img loading="lazy" src="img/hero_harmattan.webp" width="320" height="320" alt=""><h3>Harmattan</h3><p>Master of the dry desert wind. Her sand slows all it touches.</p><p class="pow">Dust storm</p></li>
+      <li><img loading="lazy" src="img/hero_lion.webp" width="320" height="320" alt=""><h3>Iron Lion</h3><p>Heavy armour, a golden mane and a spinning gun.</p><p class="pow">Lion roar</p></li>
+      <li><img loading="lazy" src="img/hero_solo.webp" width="320" height="320" alt=""><h3>Commander Solo</h3><p>He flies, and his blade of light cuts through any armour.</p><p class="pow">Sunfall</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="horde" id="horde">
+  <div class="god"><img loading="lazy" src="img/god.webp" width="1920" height="1080" alt="The Dreadrot God on a giant beast with three open jaws, on a road between lava fields"><div><h2>They were people once</h2><p>The Dreadrot turns the living into beasts. Raiders come first, then riders on wolves, tigers and lions. In chapter 90 their god arrives. He has three lives.</p></div></div>
+  <div class="wrap"><ul class="foes" id="foes"></ul><p class="foe-say" id="fs" aria-live="polite">Tap a monster to hear what your scouts say about it.</p></div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <div><h2>The endless run</h2><p>Waves that never stop growing, a supply shop after every one, and a record to beat in each arena.</p></div>
+    <div><h2>Your border, your flag</h2><p>Choose the country you defend. Its flag flies over the bunker in every chapter.</p></div>
+    <div><h2>Ads only when you want one</h2><p>No ad ever starts by itself. You tap a button when you want the reward, or you play without them.</p></div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Is it free?</summary><p>Yes. You can play all 100 chapters without paying. There are optional purchases and optional ads for extra rewards.</p></details>
+    <details><summary>Do I need internet?</summary><p>No, the game runs offline. You only need internet to download it, to watch an ad for a reward, or to buy something.</p></details>
+    <details><summary>Which phones can run it?</summary><p>Android 7 or later, with at least 3 GB of memory. The download is about 400 MB.</p></details>
+    <details><summary>When does it come out?</summary><p>It is getting ready for Google Play now. The button on this page will open the store as soon as it is there.</p></details>
+    <details><summary>Is it for children?</summary><p>The game is made for players aged 13 and older. It has battles against monsters, with blood.</p></details>
+    <details><summary>How do I get help?</summary><p>Write to <a href="mailto:solodoanch@gmail.com">solodoanch@gmail.com</a>.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.webp" width="1000" height="269" alt="Bunker Heroes: Tower Defense" loading="lazy">
+    <p class="acts"><a class="btn" data-play>Coming to Google Play</a></p>
+    <p><a href="privacy/">Privacy policy</a><a href="mailto:solodoanch@gmail.com">Contact</a></p>
+    <p class="fine">© 2026 Solo Anch. All rights reserved. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>

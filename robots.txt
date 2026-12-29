@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soloanch.github.io/sitemap.xml
